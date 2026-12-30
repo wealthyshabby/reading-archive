@@ -16,7 +16,7 @@ summary: "从机构内部激励错位、共识化合投、FA 守门人机制、�
 > - **内部激励函数失灵**：超过 90% 的初级投资人拿不到 Carry，缺乏押注非共识项目的经济动机；中层晋升路径高度不确定，倾向于刷行业曝光寻求外跳；投决权高度集中在 2–3 位核心合伙人甚至单一决策者手中。
 > - **共识承销取代 Alpha 押注**：由于现金退出周期长达 7–10 年，机构普遍偏好“清北/斯坦福背景 + 大厂高管 + 高引学者”等强共识标签，通过快速下一轮融资制造账面浮盈（Markup），以降低职业风险并应付 LP 汇报。
 > - **FA 守门人与信息不对称套利**：外部 FA 收取 1%–5% 佣金，不仅弥补技术型创业者的融资叙事短板、协调机构间利益分配，还通过定向锁定头部领投方制造 FOMO，人为推高后续轮次估值。
-> - **中美双向募资挤压**：美元端受地缘政治及美国对外投资限制（2025 年生效规则、COINS Act 及 2026 年 10 月财政部拟议新规）影响大幅撤退；人民币端由国资与地方引导基金主导，附带 1.2x–2x 返投要求与严苛配资条件，跨境架构亦受 837 号令与 49 号令穿透监管。
+> - **中美双向募资挤压**：美元端受地缘政治及美国对外投资限制（2025 年生效规则、COINS Act 及 2026 年 10 月财政部拟议新规）影响大幅撤退（2022–2024 年美元基金募资骤降 92%）；人民币端由国资与地方引导基金主导（占比升至 84%），附带 1.2x–2x 返投要求与严苛配资条件，跨境架构亦受 837 号令与 49 号令穿透监管。
 > - **退出渠道收窄与个人连带回购**：本土并购稀缺、海外并购受安全审查（如 Manus 案）收紧、A 股与港股上市门槛及流动性受限；大量投资协议附带个人连带责任的回购条款，形成“流动性枯竭 → DPI 缺失 → Carry 落空 → 激励扭曲”的负反馈闭环。
 
 - **原文链接**：[点击查看原文](https://threadnavigator.com/thread/2134848255586713673/)
@@ -24,6 +24,8 @@ summary: "从机构内部激励错位、共识化合投、FA 守门人机制、�
 - **发布 / 收录**：2026-12-21 / 2026-12-30
 
 ## 正文存档
+
+![题图：中国风险投资生态插画](https://pbs.twimg.com/media/HZ5anrFbMAEb2Fh.jpg)
 
 An inside-out look at how Chinese VC works in 2026 — from carry-less junior associates, deal brokers, to U.S. investment bans, and personal-liability buybacks.
 
@@ -34,6 +36,8 @@ Why would a venture fund command its youngest investors to reconstruct a rival's
 To understand why, you have to start inside the office: at the desk of a 24-year-old associate, inside a two-person investment committee (IC), and inside the WeChat group chats where deals get gossiped about, packaged, and traded. The first three sections of this article focus primarily on the internal dynamics of China's market-oriented U.S. dollar and dual-currency venture funds, before state-backed RMB capital and cross-border regulation enter the picture. Only after you see how that internal machinery operates does the macro-level understanding of the VC landscape snap into full view.
 
 I'd like to walk you through the five defining attributes of Chinese venture capital today.
+
+![中国 VC 激励循环示意图：Credit now. Cash later, if ever.](https://pbs.twimg.com/media/HZ5dN9HagAAFNCr.jpg)
 
 ### 1. Inside the firm: a broken reward function
 
@@ -104,6 +108,8 @@ Raising LP capital in China is now getting squeezed from both sides of the Pacif
 The USD pullback was already well underway when U.S. outbound investment rules took effect in January 2025. That December, Congress enacted the bipartisan COINS Act inside the annual defense bill, locking those rules into a seven-year statutory framework running through December 2032. Recently, in October 2026, the U.S. Treasury went further, proposing rules that move toward an outright ban on U.S. investors backing covered Chinese companies building AI applications, agents, and robots, alongside biotech and supercomputing.
 
 In practice, carving out AI removes the main reason to invest in Chinese tech for almost all U.S. investors. Most simply walked away, leaving China's USD funds fighting over a small pool of Middle East sovereign wealth funds and Asian family offices.
+
+![数据图：2017-2024 年中国美元基金与人民币基金募资对比及美国对外投资政策时间轴（USD fundraising fell 92% from 2022 to 2024）](https://pbs.twimg.com/media/HZ5emzLbAAApyUZ.jpg)
 
 On the domestic RMB side, state capital has taken over. With foreign LPs retreating, government guidance funds and state-owned enterprises now anchor the market. That money comes with heavy strings:
 
